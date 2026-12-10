@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+dist-ssr/
+
+# Local environment & editor artifacts
+.env
+.env.local
+.env.*.local
+.vercel
+.DS_Store
+Thumbs.db
+*.local

@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Times New Roman", Times, serif;
+  --font-display: "Times New Roman", Times, serif;
+  --font-mono: "Times New Roman", Times, serif;
+  --color-obsidian: #05070c;
+  --color-charcoal: #0a0f1a;
+  --color-surface: #0f1626;
+}
+
+* {
+  font-family: "Times New Roman", Times, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    background-color: #05070c;
+    color: #e2e8f0;
+    font-family: "Times New Roman", Times, serif;
+  }
+
+  body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: #05070c;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display, code, pre, .font-mono {
+    font-family: "Times New Roman", Times, serif;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #05070c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #1e293b 0%, #334155 100%);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #3b82f6 0%, #8b5cf6 100%);
+}
+
+/* Architectural subtle background grid */
+.bg-architect-grid {
+  background-size: 56px 56px;
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.045) 1px, transparent 1px);
+}
+
+/* Luxury glassmorphism panel */
+.glass-panel {
+  background: linear-gradient(145deg, rgba(15, 22, 38, 0.78), rgba(8, 12, 22, 0.88));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(148, 163, 184, 0.13);
+  box-shadow:
+    0 20px 50px -15px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.05);
+}
+
+.glass-panel-hover {
+  transition: border-color 0.3s ease, box-shadow 0.35s ease, transform 0.3s ease;
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(59, 130, 246, 0.38);
+  box-shadow:
+    0 24px 60px -12px rgba(37, 99, 235, 0.18),
+    0 0 0 1px rgba(139, 92, 246, 0.12),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
+}
+
+/* Gradient text utilities */
+.text-gradient-brand {
+  background: linear-gradient(110deg, #38bdf8 0%, #60a5fa 45%, #a78bfa 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gradient-silver {
+  background: linear-gradient(180deg, #ffffff 0%, #cbd5e1 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Subtle noise texture overlay */
+.noise-overlay {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

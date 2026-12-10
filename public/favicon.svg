@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="mmGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="55%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#070A12" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="url(#mmGrad)" stroke-opacity="0.65" stroke-width="2" />
+  <path d="M14 44V20h5.2l7.3 13.8L33.8 20H39v24h-4.6V28.2L28 40h-3l-6.4-11.8V44H14Zm29 0V20h5l6.8 13.2L61.6 20H50" fill="none" />
+  <text x="32" y="40" text-anchor="middle" font-family="Times New Roman, Times, serif" font-weight="800" font-size="24" letter-spacing="-1" fill="url(#mmGrad)">MM</text>
+</svg>
